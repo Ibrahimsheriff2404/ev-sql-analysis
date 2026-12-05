@@ -122,3 +122,14 @@ FROM ranked
 WHERE rnk = 1
 ORDER BY vehicles DESC;
 
+-- Q10: Top 10 cities in King County
+SELECT
+    City,
+    COUNT(*) AS vehicles,
+    ROUND(100.0 * COUNT(*) /
+        (SELECT COUNT(*) FROM ev_data WHERE County = 'King'), 2) AS pct_of_king
+FROM ev_data
+WHERE County = 'King'
+GROUP BY City
+ORDER BY vehicles DESC
+LIMIT 10;
