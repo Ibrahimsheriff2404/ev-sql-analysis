@@ -1,4 +1,3 @@
-# ev-sql-analysis
 # EV Market Analysis in SQL (Washington State)
 
 ## Goal
@@ -33,17 +32,6 @@ All queries are in [queries.sql](queries.sql).
 10. Top cities within King County
 
 ## Key Findings
-## Sample Results
-
-**Q2: Top 10 makes by registrations**
-![Q2 top makes](images/q2_top_makes.png)
-
-**Q7: Year-over-year growth in registrations**
-![Q7 year-over-year growth](images/q7_yoy_growth.png)
-
-**Q9: Best-selling model within each top-5 make**
-![Q9 top models](images/q9_top_models.png)
-
 - Tesla holds 40.76% of all registrations (124,009 vehicles); its Model Y
   alone accounts for 68,034.
 - King County holds 47.85% of vehicles with a known county (145,585).
@@ -52,6 +40,20 @@ All queries are in [queries.sql](queries.sql).
   and fell 19.8% in 2024 and 25.7% in 2025.
 - Electric range is recorded for 99.4% of 2020 vehicles but only 24.8% of
   2021 vehicles, so range comparisons apply to older models.
+
+## Sample Results
+
+**Q2: Top 10 makes by registrations**
+
+![Q2 top makes](images/q2_top_makes.png)
+
+**Q7: Year-over-year growth in registrations**
+
+![Q7 year-over-year growth](images/q7_yoy_growth.png)
+
+**Q9: Best-selling model within each top-5 make**
+
+![Q9 top models](images/q9_top_models.png)
 
 ## Data Notes
 - Zero values in `Electric Range` mean "not recorded", so queries convert
