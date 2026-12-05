@@ -33,6 +33,17 @@ All queries are in [queries.sql](queries.sql).
 10. Top cities within King County
 
 ## Key Findings
+## Sample Results
+
+**Q2: Top 10 makes by registrations**
+![Q2 top makes](images/q2_top_makes.png)
+
+**Q7: Year-over-year growth in registrations**
+![Q7 year-over-year growth](images/q7_yoy_growth.png)
+
+**Q9: Best-selling model within each top-5 make**
+![Q9 top models](images/q9_top_models.png)
+
 - Tesla holds 40.76% of all registrations (124,009 vehicles); its Model Y
   alone accounts for 68,034.
 - King County holds 47.85% of vehicles with a known county (145,585).
